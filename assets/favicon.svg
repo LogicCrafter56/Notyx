@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Notyx">
+  <defs>
+    <linearGradient id="notyx-bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2a2440"/>
+      <stop offset="1" stop-color="#141414"/>
+    </linearGradient>
+    <linearGradient id="notyx-violet" x1="0" y1="16" x2="0" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <!-- Obsidian tile -->
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#notyx-bg)" stroke="#3a3358" stroke-width="1.5"/>
+  <!-- N monogram -->
+  <path d="M19 45 V19 L45 45 V19" fill="none" stroke="url(#notyx-violet)"
+        stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

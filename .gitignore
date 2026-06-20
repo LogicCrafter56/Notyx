@@ -1,0 +1,10 @@
+# Personal encrypted notes — DO NOT commit
+data/*.md.enc
+data/**/*.md.enc
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
