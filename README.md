@@ -88,18 +88,6 @@ password and even *you* can't recover the notes — that's the point.
 
 ---
 
-## 🖼️ Screenshots
-
-> _Add your own screenshots here_ — e.g. the login/create-vault screen and the
-> editor in Live Preview mode.
-
-```
-docs/login.png
-docs/editor.png
-```
-
----
-
 ## 🚀 Installation
 
 ### Requirements
@@ -221,7 +209,7 @@ notyx/
 
 ## 📜 License
 
-Add your license of choice here (e.g. MIT).
+MIT license 
 
 ---
 
